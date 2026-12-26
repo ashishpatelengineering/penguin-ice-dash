@@ -1,6 +1,6 @@
 # Penguin Ice Dash
 
-Play as Pip, a penguin sliding along an icy road while day turns into night.
+(Play)[https://ashishpatelengineering.github.io/penguin-ice-dash/] as Pip, a penguin sliding along an icy road while day turns into night.
 
 ## Controls
 | Action | Touch | Keyboard |
