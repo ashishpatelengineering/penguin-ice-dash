@@ -1,0 +1,1 @@
+{"name": "Penguin Ice Dash", "short_name": "Ice Dash", "start_url": "./", "display": "fullscreen", "orientation": "portrait", "background_color": "#bfe0fb", "theme_color": "#bfe0fb", "icons": [{"src": "assets/icons/icon.png", "sizes": "512x512", "type": "image/png"}]}

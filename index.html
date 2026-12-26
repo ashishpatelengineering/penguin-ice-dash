@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Penguin Ice Dash">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Penguin Ice Dash</title>
+<link rel="apple-touch-icon" href="assets/icons/icon.png">
+<link rel="icon" href="assets/icons/icon.png">
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Penguin Ice Dash. Drag to steer, tap or press space to jump."></canvas>
+<div id="pick">
+<h1>Penguin<br>Ice Dash</h1>
+<img id="pip" alt="Pip the penguin">
+<button id="go" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l14 8-14 8z"/></svg></button>
+<div id="music"><button id="prev" aria-label="Previous tune"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4L6.5 10l6 6"/></svg></button><button id="tune" aria-live="polite"></button><button id="next" aria-label="Next tune"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button></div>
+<p id="now" aria-live="polite"></p>
+</div>
+<script src="js/art.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+:root{--ink:#17305c;--berry:#e93e52;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#bfe0fb;color:var(--ink);font-family:Fredoka,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+button{font-family:inherit;font-weight:700;color:var(--ink);cursor:pointer;touch-action:manipulation;border:0}
+button:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#pick{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;overflow-y:auto;text-align:center;padding:min(6vh,44px) 16px min(3vh,18px)}
+h1{font-size:min(16.4vw,8.7vh,64px);line-height:.98;color:#fff;text-shadow:0 5px 0 #17305c}
+#pip{flex:1 1 0;min-height:120px;width:100%;max-width:340px;object-fit:contain;margin:8px 0}
+#go{flex:none;position:relative;width:96px;height:96px;border-radius:50%;background:linear-gradient(#5a6488,#2a3152 52%,#141a30);box-shadow:inset 0 -7px 12px #00000030,inset 0 3px 3px #ffffff66,0 12px 22px #141a3055,0 3px 6px #141a3055;display:grid;place-items:center}
+#go::before{content:'';position:absolute;left:19px;right:19px;top:6px;height:30px;border-radius:50%;background:linear-gradient(#ffffff66,#ffffff00)}
+#go svg{position:relative;width:40px;height:40px;margin-left:5px;fill:#fff;stroke:#fff;stroke-width:3.5;stroke-linejoin:round;filter:drop-shadow(0 2px 2px #0003)}
+#music{flex:none;position:relative;display:flex;align-items:center;justify-content:space-between;width:min(100%,262px);height:50px;margin-top:min(3vh,26px);border-radius:25px;background:linear-gradient(#ffffff,#f1f7ff 52%,#d3e4f8);box-shadow:inset 0 -7px 12px #8fb4e066,0 12px 22px #2c5a9440,0 3px 6px #2c5a9440}
+#music button{position:relative;height:50px;background:transparent;border-radius:25px;color:#2a3152}
+#prev,#next{width:50px;display:grid;place-items:center}
+#prev svg,#next svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+#tune{flex:1;font-size:16px;letter-spacing:.3px}
+#now{flex:none;min-height:18px;margin-top:4px;font-size:13px;font-weight:700}
