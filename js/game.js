@@ -680,9 +680,6 @@ function fill(){
 }
 function place(d){dist=d;objs=[];sparks=[];nextItem=d+(hint>0?170:70);lastHole=d;nextProp=d+22;x=air=jv=stumble=vx=lastX=lean=pan=party=tumble=0;nextPet=d+700+pick(700);fill()}
 function save(){try{localStorage.setItem('iceDashRun',JSON.stringify({dist,time,fishN,flagN,giftN,fam}))}catch(e){}}
-function sayHi(){
-  try{const v=new SpeechSynthesisUtterance('Prashant');v.lang='en-US';v.pitch=1.7;speechSynthesis.cancel();speechSynthesis.speak(v)}catch(e){}
-}
 function greet(){
   const e=HELLO-hello;if(hello<=0||st!=='play'||e<.3)return;
   const k=ease((e-.3)/.22),y=PY-166;
@@ -703,7 +700,7 @@ function meet(){
 function start(){
   const first=meet();st='play';hello=first?HELLO:0;speed=1;level=0;saved=time;touches.clear();held={};falling=[];if(!hinted){hinted=true;hint=6.6}place(dist);
   try{if(matchMedia('(pointer:coarse)').matches)document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{})}catch(e){}
-  $('pick').hidden=true;playTune(tune,true);if(first)sayHi();else sfx('flag',.6);
+  $('pick').hidden=true;playTune(tune,true);sfx('flag',.6);
   // on a phone, Play also fills the screen where the browser allows it
   const root=document.documentElement,full=root.requestFullscreen||root.webkitRequestFullscreen;
   if(full&&matchMedia('(pointer:coarse)').matches)try{const p=full.call(root);p&&p.catch(()=>{})}catch(e){}
