@@ -690,15 +690,8 @@ function greet(){
   g.fillStyle='#fff';g.fillText('Prashant',0,5);
   g.restore();
 }
-// he gives his name only at the very beginning: the first time the game is ever played here
-let met=false;
-function meet(){
-  let first=!met;met=true;
-  try{first=first&&!localStorage.getItem('iceDashMet');localStorage.setItem('iceDashMet','1')}catch(e){}
-  return first;
-}
 function start(){
-  const first=meet();st='play';hello=first?HELLO:0;speed=1;level=0;saved=time;touches.clear();held={};falling=[];if(!hinted){hinted=true;hint=6.6}place(dist);
+  st='play';hello=HELLO;speed=1;level=0;saved=time;touches.clear();held={};falling=[];if(!hinted){hinted=true;hint=6.6}place(dist);
   try{if(matchMedia('(pointer:coarse)').matches)document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{})}catch(e){}
   $('pick').hidden=true;playTune(tune,true);sfx('flag',.6);
   // on a phone, Play also fills the screen where the browser allows it
