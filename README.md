@@ -1,6 +1,6 @@
 # Penguin Ice Dash
 
-Play as Prashant, a penguin sliding along an icy road while day turns into night.
+[Play](https://ashishpatelengineering.github.io/penguin-ice-dash/) as Prashant, a penguin sliding along an icy road while day turns into night.
 
 ## Controls
 | Action | Touch | Keyboard |
